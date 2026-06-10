@@ -1,0 +1,15 @@
+numpy
+pandas
+chromadb
+sentence-transformers
+rank-bm25
+numpy
+pandas
+matplotlib
+seaborn
+pypdf
+python-docx
+jupyter
+scikit-learn
+langchain
+langchain-community

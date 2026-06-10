@@ -1,0 +1,16 @@
+Candidate 17
+
+Education
+B.Tech Computer Science
+
+Experience
+3 years experience as AI Engineer
+
+Skills
+Python, LangChain, RAG, LLM, Vector Database
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional

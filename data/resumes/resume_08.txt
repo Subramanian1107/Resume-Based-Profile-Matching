@@ -1,0 +1,16 @@
+Candidate 8
+
+Education
+B.Tech Computer Science
+
+Experience
+2 years experience as ML Engineer
+
+Skills
+Python, PyTorch, TensorFlow, Docker, Kubernetes
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional

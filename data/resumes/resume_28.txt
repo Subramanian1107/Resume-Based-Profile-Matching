@@ -1,0 +1,16 @@
+Candidate 28
+
+Education
+B.Tech Computer Science
+
+Experience
+6 years experience as Backend Engineer
+
+Skills
+Java, Spring Boot, Microservices, SQL
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional

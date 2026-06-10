@@ -1,0 +1,16 @@
+Candidate 7
+
+Education
+B.Tech Computer Science
+
+Experience
+9 years experience as Data Scientist
+
+Skills
+Python, SQL, Machine Learning, AWS, Spark
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional

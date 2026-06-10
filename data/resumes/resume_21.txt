@@ -1,0 +1,16 @@
+Candidate 21
+
+Education
+B.Tech Computer Science
+
+Experience
+7 years experience as Data Engineer
+
+Skills
+Python, Spark, Kafka, AWS, ETL
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional

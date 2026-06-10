@@ -1,0 +1,16 @@
+Candidate 18
+
+Education
+B.Tech Computer Science
+
+Experience
+4 years experience as DevOps Engineer
+
+Skills
+AWS, Docker, Kubernetes, CI/CD, Terraform
+
+Projects
+Built enterprise systems and cloud applications.
+
+Certifications
+AWS Certified Professional
